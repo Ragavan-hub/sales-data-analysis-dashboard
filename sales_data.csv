@@ -1,0 +1,11 @@
+Date,Product,Quantity,Sales,Region
+2023-01-01,Laptop,5,250000,South
+2023-01-05,Mobile,10,150000,North
+2023-02-02,Laptop,3,150000,East
+2023-02-10,Tablet,8,80000,West
+2023-03-01,Mobile,12,180000,South
+2023-03-12,Laptop,4,200000,North
+2023-04-03,Tablet,6,60000,East
+2023-04-15,Mobile,15,225000,West
+2023-05-01,Laptop,6,300000,South
+2023-05-20,Tablet,10,100000,North
